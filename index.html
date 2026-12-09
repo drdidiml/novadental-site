@@ -6,8 +6,8 @@
 <title>Nova Dental — عيادة أسنان في نواكشوط</title>
 <meta name="description" content="Nova Dental — عيادة أسنان. احجزوا موعدكم عبر واتساب في دقيقة. Cabinet dentaire : prenez rendez-vous sur WhatsApp.">
 <meta name="theme-color" content="#175264">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" type="image/png" href="/icon.png">
-<link rel="apple-touch-icon" href="/logo.jpg">
 <meta property="og:title" content="Nova Dental">
 <link rel="canonical" href="https://novadentalmr.com/">
 <meta property="og:type" content="website">
@@ -22,7 +22,6 @@
 <link rel="alternate" hreflang="en" href="https://novadentalmr.com/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://novadentalmr.com/">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#175264">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Nova Dental", "url": "https://novadentalmr.com/", "image": "https://novadentalmr.com/og.jpg", "logo": "https://novadentalmr.com/og.jpg", "telephone": "+22236332019", "address": {"@type": "PostalAddress", "streetAddress": "Rue de Doha, Tevragh Zeina", "addressLocality": "Nouakchott", "addressCountry": "MR"}, "geo": {"@type": "GeoCoordinates", "latitude": 18.1104367, "longitude": -15.9760011}, "hasMap": "https://www.google.com/maps/place/Nova+Dental/@18.1104418,-15.978576,788m/data=!3m2!1e3!4b1!4m6!3m5!1s0xe964dc6e09bc3e7:0x4ffe8a5fd906b1a0!8m2!3d18.1104367!4d-15.9760011!16s%2Fg%2F11vbp8w_qt", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "17:00", "closes": "20:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday"], "opens": "09:00", "closes": "12:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday"], "opens": "17:00", "closes": "20:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "17:00", "closes": "20:30"}], "availableLanguage": ["ar", "fr", "en"]}</script>
 <script>
 /* ============================================================================================
@@ -45,7 +44,7 @@ const CLINIC = {
   mapPoint: '18.1104367,-15.9760011',   // where the pin of the page's map stands (latitude,longitude), or ''
   mapUrl: 'https://www.google.com/maps/place/Nova+Dental/@18.1104418,-15.978576,788m/data=!3m2!1e3!4b1!4m6!3m5!1s0xe964dc6e09bc3e7:0x4ffe8a5fd906b1a0!8m2!3d18.1104367!4d-15.9760011!16s%2Fg%2F11vbp8w_qt',
   hours: [
-    { d: ['Lundi – Jeudi', 'الإثنين – الخميس', 'Monday – Thursday'], h: ['09:00 – 14:00', '17:00 – 20:30'] },
+    { d: ['Lundi – Jeudi', 'الاثنين – الخميس', 'Monday – Thursday'], h: ['09:00 – 14:00', '17:00 – 20:30'] },
     { d: ['Vendredi', 'الجمعة', 'Friday'], h: ['09:00 – 12:30', '17:00 – 20:30'] },
     { d: ['Samedi', 'السبت', 'Saturday'], h: ['09:00 – 14:00', '17:00 – 20:30'] },
     { d: ['Dimanche', 'الأحد', 'Sunday'], h: null }
@@ -227,7 +226,13 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
 .fab .wa { width: 100%; }
 
 @media (max-width: 860px) {
-  .lnks, .top .wa { display: none; }
+  .top .wa { display: none; }
+  .top .wrap { flex-wrap: wrap; height: auto; row-gap: 0; padding-block: 10px 4px; }
+  .top nav { display: contents; }
+  .langs { margin-inline-start: auto; }
+  .lnks { order: 3; flex-basis: 100%; justify-content: center; font-size: 14px; }
+  .lnks a { padding: 8px 10px; }
+  html { scroll-padding-top: 124px; }
   .brand b { font-size: 15px; letter-spacing: 2.5px; }
   .hero .wrap { padding-block: 36px 110px; gap: 34px; }
   .orb-w { display: none; }
@@ -276,7 +281,7 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
         <button type="button" data-lang="fr" lang="fr">FR<span class="sr"> Français</span></button>
         <button type="button" data-lang="en" lang="en">EN<span class="sr"> English</span></button>
       </div>
-      <a class="wa" data-wa href="https://wa.me/22227033838?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Nova%20Dental%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><span data-i="navBook">احجز موعداً</span></a>
+      <a class="wa" data-wa href="https://wa.me/22227033838?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Nova%20Dental%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><span data-i="navBook">احجزوا موعدكم</span></a>
     </nav>
   </div>
 </header>
@@ -290,8 +295,8 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
       <h1 data-i="h1" data-html>ابتسامتكم<br>في <em>أيدٍ أمينة</em>.</h1>
       <p class="sub" data-i="sub">احجزوا موعدكم في Nova Dental خلال دقيقة واحدة عبر واتساب: مساعدنا يجيبكم فوراً، ليلاً ونهاراً.</p>
       <div class="cta">
-        <a class="wa" data-wa href="https://wa.me/22227033838?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Nova%20Dental%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-i="ctaWa">احجز عبر واتساب</span></a>
-        <a class="ghost" href="#services" data-i="ctaMore">تعرّف على خدماتنا</a>
+        <a class="wa" data-wa href="https://wa.me/22227033838?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Nova%20Dental%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-i="ctaWa">احجزوا عبر واتساب</span></a>
+        <a class="ghost" href="#services" data-i="ctaMore">تعرّفوا على خدماتنا</a>
       </div>
       <div class="quick">
         <a href="tel:+22236332019"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-i="callBtn">اتصلوا بالعيادة</span></a>
@@ -315,7 +320,7 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
     <p class="lead" data-i="howP">لا استمارات ولا حساب جديد: كل شيء يتم داخل واتساب الذي تستعملونه أصلاً.</p>
     <div class="how-g">
       <div class="st">
-        <div><div class="n">01</div><div><h3 data-i="s1h">اضغطوا على «احجز»</h3><p data-i="s1p">يفتح واتساب على محادثة Nova Dental برسالة جاهزة.</p></div></div>
+        <div><div class="n">01</div><div><h3 data-i="s1h">اضغطوا على «احجزوا عبر واتساب»</h3><p data-i="s1p">يفتح واتساب على محادثة Nova Dental برسالة جاهزة.</p></div></div>
         <div><div class="n">02</div><div><h3 data-i="s2h">اختاروا الوقت المناسب</h3><p data-i="s2p">يعرض عليكم المساعد الأوقات المتاحة، فتختارون بضغطة واحدة.</p></div></div>
         <div><div class="n">03</div><div><h3 data-i="s3h">تم التأكيد</h3><p data-i="s3p">تصلكم رسالة التأكيد ثم تذكير قبل الموعد. طرأ طارئ؟ أخبرونا في المحادثة نفسها.</p></div></div>
       </div>
@@ -337,7 +342,7 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
     <div class="eyebrow" data-i="svEye">خدماتنا</div>
     <h2 data-i="svH">علاجات أسنان متكاملة</h2>
     <p class="lead" data-i="svP">من الفحص الأول إلى أدق العلاجات، في عيادة حديثة ومريحة.</p>
-    <div class="sv" id="sv"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6a2 2 0 0 1 2 2v0h1a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1a2 2 0 0 1 2-2z"/><path d="M8.500 13.500l2.500 2.500 4.500-5"/></svg></div><div><h3>الفحص والاستشارة</h3><p>فحص شامل وشرح واضح وخطة علاج تناسبكم.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.600 4 2.500 6 6.500 6.500-4 .500-5.900 2.500-6.500 6.500-.600-4-2.500-6-6.500-6.500C9.500 9 11.400 7 12 3z"/><path d="M18.500 15.500c.300 1.700 1 2.500 2.500 2.800-1.500.300-2.200 1.100-2.500 2.700-.300-1.600-1-2.400-2.500-2.700 1.500-.300 2.200-1.100 2.500-2.800z"/></svg></div><div><h3>تنظيف الأسنان وإزالة الجير</h3><p>أسنان نظيفة ولثة سليمة: الوقاية خير من العلاج.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.500 3.500c1.700 0 2.800 1 4.500 1s2.800-1 4.500-1c2.300 0 4 2 4 4.800 0 2.200-1 3.700-1.500 6-.500 2.300-.700 6.200-2.500 6.200-1.700 0-1.300-5-4.500-5s-2.800 5-4.500 5c-1.800 0-2-3.900-2.500-6.200-.500-2.300-1.500-3.800-1.500-6 0-2.800 1.700-4.800 4-4.800z"/></svg></div><div><h3>علاج التسوس وعلاج العصب</h3><p>نعالج السن ونزيل الألم ونحافظ عليه أطول مدة ممكنة.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16l1.500-10-5 4L12 5l-4.500 7-5-4L4 18z"/><path d="M4 21h16"/></svg></div><div><h3>تيجان الأسنان</h3><p>تاج ثابت يعيد للسن قوته وللابتسامة مظهرها الطبيعي.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 5H9L8 3z"/><path d="M9.500 8l.500 3h4l.500-3"/><path d="M9.500 13.500h5M10 16.500h4M10.500 19.500h3"/><path d="M12 11v10.500"/></svg></div><div><h3>زراعة الأسنان</h3><p>تعويض السن المفقود بسن ثابت، متين وطبيعي المظهر.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4.500 13.500H11L10 22l8.500-11.500H12L13 2z"/></svg></div><div><h3>الحالات المستعجلة</h3><p>ألم، سن مكسور أو تورم: راسلونا ونستقبلكم في أقرب وقت.</p></div></div></div>
+    <div class="sv" id="sv"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6a2 2 0 0 1 2 2v0h1a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1a2 2 0 0 1 2-2z"/><path d="M8.500 13.500l2.500 2.500 4.500-5"/></svg></div><div><h3>الفحص والاستشارة</h3><p>فحص شامل وشرح واضح وخطة علاج تناسبكم.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.600 4 2.500 6 6.500 6.500-4 .500-5.900 2.500-6.500 6.500-.600-4-2.500-6-6.500-6.500C9.500 9 11.400 7 12 3z"/><path d="M18.500 15.500c.300 1.700 1 2.500 2.500 2.800-1.500.300-2.200 1.100-2.500 2.700-.300-1.600-1-2.400-2.500-2.700 1.500-.300 2.200-1.100 2.500-2.800z"/></svg></div><div><h3>تنظيف الأسنان وإزالة الجير</h3><p>أسنان نظيفة ولثة سليمة: الوقاية خير من العلاج.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.500 3.500c1.700 0 2.800 1 4.500 1s2.800-1 4.500-1c2.300 0 4 2 4 4.800 0 2.200-1 3.700-1.500 6-.500 2.300-.700 6.200-2.500 6.200-1.700 0-1.300-5-4.500-5s-2.800 5-4.500 5c-1.800 0-2-3.900-2.500-6.200-.500-2.300-1.500-3.800-1.500-6 0-2.800 1.700-4.800 4-4.800z"/></svg></div><div><h3>علاج التسوس وعلاج العصب</h3><p>نعالج السن ونزيل الألم ونحافظ عليها أطول مدة ممكنة.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16l1.500-10-5 4L12 5l-4.500 7-5-4L4 18z"/><path d="M4 21h16"/></svg></div><div><h3>تيجان الأسنان</h3><p>تاج ثابت يعيد للسن قوتها وللابتسامة مظهرها الطبيعي.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 5H9L8 3z"/><path d="M9.500 8l.500 3h4l.500-3"/><path d="M9.500 13.500h5M10 16.500h4M10.500 19.500h3"/><path d="M12 11v10.500"/></svg></div><div><h3>زراعة الأسنان</h3><p>تعويض السن المفقودة بسن ثابتة، متينة وطبيعية المظهر.</p></div></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4.500 13.500H11L10 22l8.500-11.500H12L13 2z"/></svg></div><div><h3>الحالات المستعجلة</h3><p>ألم، سن مكسورة أو تورم: راسلونا ونستقبلكم في أقرب وقت.</p></div></div></div>
   </div>
 </section>
 
@@ -345,7 +350,7 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
   <div class="wrap">
     <div class="panel">
       <div class="panel-m">
-        <div class="eyebrow" data-i="bkEye">احجز موعداً</div>
+        <div class="eyebrow" data-i="bkEye">احجزوا موعدكم</div>
         <h2 data-i="bkH">احجزوا الآن</h2>
         <p class="lead" data-i="bkP">أخبرونا بسبب الزيارة، والباقي يتم عبر واتساب مع مساعدنا.</p>
         <h3 id="why-l" data-i="bkWhy">سبب الزيارة</h3>
@@ -357,7 +362,7 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
       </div>
       <aside class="hours">
         <h3 data-i="hrsH">أوقات العمل</h3>
-        <ul class="hrs" id="hrs"><li><span>الإثنين – الخميس</span><span class="hh"><span class="ltr">09:00 – 14:00</span><span class="ltr">17:00 – 20:30</span></span></li><li><span>الجمعة</span><span class="hh"><span class="ltr">09:00 – 12:30</span><span class="ltr">17:00 – 20:30</span></span></li><li><span>السبت</span><span class="hh"><span class="ltr">09:00 – 14:00</span><span class="ltr">17:00 – 20:30</span></span></li><li><span>الأحد</span><span class="off">مغلق</span></li></ul>
+        <ul class="hrs" id="hrs"><li><span>الاثنين – الخميس</span><span class="hh"><span class="ltr">09:00 – 14:00</span><span class="ltr">17:00 – 20:30</span></span></li><li><span>الجمعة</span><span class="hh"><span class="ltr">09:00 – 12:30</span><span class="ltr">17:00 – 20:30</span></span></li><li><span>السبت</span><span class="hh"><span class="ltr">09:00 – 14:00</span><span class="ltr">17:00 – 20:30</span></span></li><li><span>الأحد</span><span class="off">مغلق</span></li></ul>
       </aside>
     </div>
     <div class="find-g">
@@ -376,7 +381,7 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
   <div class="wrap faq">
     <div class="eyebrow" data-i="fqEye">أسئلة شائعة</div>
     <h2 data-i="fqH">معلومات مفيدة</h2>
-    <div id="fq"><details><summary><span>كيف أحجز موعداً؟</span></summary><p>اضغطوا على «احجز عبر واتساب» وأرسلوا الرسالة الجاهزة. يعرض عليكم مساعدنا الأوقات المتاحة ويؤكد موعدكم داخل المحادثة.</p></details><details><summary><span>هل يمكنني تغيير الموعد أو إلغاؤه؟</span></summary><p>نعم. يكفي أن تردوا في محادثة واتساب نفسها، ويصل طلبكم إلى فريق العيادة.</p></details><details><summary><span>لا أستعمل واتساب، ماذا أفعل؟</span></summary><p>اتصلوا بالعيادة على الرقم المذكور أعلاه خلال أوقات العمل، وسنحجز لكم الموعد هاتفياً.</p></details><details><summary><span>ماذا لو كان الألم شديداً؟</span></summary><p>خلال أوقات العمل اتصلوا بالعيادة وسنستقبلكم في أقرب وقت. وعلى واتساب اختاروا «ألم / حالة مستعجلة»: يرد المساعد في أي وقت، ويطّلع الفريق على الطلبات المستعجلة عند فتح العيادة. وفي حال صعوبة في التنفس أو البلع، أو تورّم يمتد إلى العين أو الرقبة، توجّهوا فوراً إلى قسم الطوارئ في المستشفى.</p></details></div>
+    <div id="fq"><details><summary><span>كيف أحجز موعداً؟</span></summary><p>اضغطوا على «احجزوا عبر واتساب» وأرسلوا الرسالة الجاهزة. يعرض عليكم مساعدنا الأوقات المتاحة ويؤكد موعدكم داخل المحادثة.</p></details><details><summary><span>هل يمكنني تغيير الموعد أو إلغاؤه؟</span></summary><p>نعم. يكفي أن تردوا في محادثة واتساب نفسها، ويصل طلبكم إلى فريق العيادة.</p></details><details><summary><span>لا أستعمل واتساب، ماذا أفعل؟</span></summary><p>اتصلوا بالعيادة على الرقم المذكور أعلاه خلال أوقات العمل، وسنحجز لكم الموعد هاتفياً.</p></details><details><summary><span>ماذا لو كان الألم شديداً؟</span></summary><p>خلال أوقات العمل اتصلوا بالعيادة وسنستقبلكم في أقرب وقت. وعلى واتساب اختاروا «ألم / حالة مستعجلة»: يرد المساعد في أي وقت، ويطّلع الفريق على الطلبات المستعجلة عند فتح العيادة. وفي حال صعوبة في التنفس أو البلع، أو تورّم يمتد إلى العين أو الرقبة، توجّهوا فوراً إلى قسم الطوارئ في المستشفى.</p></details></div>
   </div>
 </section>
 </main>
@@ -391,7 +396,7 @@ footer a.pw { color: #f0dc93; font-weight: 700; display: inline-block; padding-b
   </div>
 </footer>
 
-<div class="fab"><a class="wa" data-wa href="https://wa.me/22227033838?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Nova%20Dental%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-i="ctaWa">احجز عبر واتساب</span></a></div>
+<div class="fab"><a class="wa" data-wa href="https://wa.me/22227033838?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Nova%20Dental%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-i="ctaWa">احجزوا عبر واتساب</span></a></div>
 
 <script>
 /* every text of the page: [fr, ar, en] */
@@ -399,31 +404,31 @@ const T = {
   navServices: ['Soins', 'خدماتنا', 'Care'],
   navHow: ['Comment réserver', 'طريقة الحجز', 'How to book'],
   navHours: ['Horaires', 'أوقات العمل', 'Hours'],
-  navBook: ['Prendre rendez-vous', 'احجز موعداً', 'Book a visit'],
+  navBook: ['Prendre rendez-vous', 'احجزوا موعدكم', 'Book a visit'],
   kick: ['Réservation en ligne · réponse immédiate', 'حجز عبر الإنترنت · رد فوري', 'Online booking · instant reply'],
   h1: ['Votre sourire,<br>entre de <em>bonnes mains</em>.', 'ابتسامتكم<br>في <em>أيدٍ أمينة</em>.', 'Your smile,<br>in <em>good hands</em>.'],
   sub: ['Prenez rendez-vous chez Nova Dental en une minute, directement sur WhatsApp : notre assistant vous répond tout de suite, de jour comme de nuit.',
         'احجزوا موعدكم في Nova Dental خلال دقيقة واحدة عبر واتساب: مساعدنا يجيبكم فوراً، ليلاً ونهاراً.',
         'Book your visit at Nova Dental in one minute, right on WhatsApp: our assistant answers at once, day or night.'],
-  ctaWa: ['Réserver sur WhatsApp', 'احجز عبر واتساب', 'Book on WhatsApp'],
-  ctaMore: ['Voir nos soins', 'تعرّف على خدماتنا', 'See our care'],
+  ctaWa: ['Réserver sur WhatsApp', 'احجزوا عبر واتساب', 'Book on WhatsApp'],
+  ctaMore: ['Voir nos soins', 'تعرّفوا على خدماتنا', 'See our care'],
   t1: ['Sans appel, sans attente', 'بلا اتصال ولا انتظار', 'No call, no waiting'],
   t2: ['Rappel avant le rendez-vous', 'تذكير قبل الموعد', 'Reminder before your visit'],
   t3: ['Français · العربية · English', 'العربية · Français · English', 'English · Français · العربية'],
   waOnline: ['en ligne', 'متصل الآن', 'online'],
   howEye: ['Réservation', 'الحجز', 'Booking'],
-  howH: ['Votre rendez-vous en trois gestes', 'موعدكم في ثلاث خطوات', 'Your visit in three steps'],
+  howH: ['Votre rendez-vous en trois étapes', 'موعدكم في ثلاث خطوات', 'Your visit in three steps'],
   howP: ['Pas de formulaire, pas de compte à créer : tout se passe dans WhatsApp, que vous avez déjà.',
          'لا استمارات ولا حساب جديد: كل شيء يتم داخل واتساب الذي تستعملونه أصلاً.',
          'No form, no account to create: it all happens in WhatsApp, which you already have.'],
-  s1h: ['Appuyez sur « Réserver »', 'اضغطوا على «احجز»', 'Tap “Book”'],
+  s1h: ['Appuyez sur « Réserver sur WhatsApp »', 'اضغطوا على «احجزوا عبر واتساب»', 'Tap “Book on WhatsApp”'],
   s1p: ['WhatsApp s’ouvre sur la conversation de Nova Dental, avec un message déjà écrit.',
         'يفتح واتساب على محادثة Nova Dental برسالة جاهزة.',
-        'WhatsApp opens on Nova Dental’s conversation, with a message already written.'],
+        'WhatsApp opens a chat with Nova Dental, with a message already written.'],
   s2h: ['Choisissez votre horaire', 'اختاروا الوقت المناسب', 'Pick your time'],
   s2p: ['L’assistant vous propose les créneaux libres : vous choisissez d’un seul geste.',
         'يعرض عليكم المساعد الأوقات المتاحة، فتختارون بضغطة واحدة.',
-        'The assistant offers the free times: you choose with one tap.'],
+        'The assistant shows the available times: you choose with one tap.'],
   s3h: ['C’est confirmé', 'تم التأكيد', 'It’s confirmed'],
   s3p: ['Vous recevez la confirmation, puis un rappel avant le rendez-vous. Un empêchement ? Vous le dites au même endroit.',
         'تصلكم رسالة التأكيد ثم تذكير قبل الموعد. طرأ طارئ؟ أخبرونا في المحادثة نفسها.',
@@ -433,7 +438,7 @@ const T = {
   svP: ['Du premier contrôle aux soins les plus complets, dans un cabinet moderne et accueillant.',
         'من الفحص الأول إلى أدق العلاجات، في عيادة حديثة ومريحة.',
         'From the first check-up to the most complete treatments, in a modern, welcoming clinic.'],
-  bkEye: ['Prendre rendez-vous', 'احجز موعداً', 'Book a visit'],
+  bkEye: ['Prendre rendez-vous', 'احجزوا موعدكم', 'Book a visit'],
   bkH: ['Réservez maintenant', 'احجزوا الآن', 'Book now'],
   bkP: ['Dites-nous pourquoi vous venez : la suite se fait sur WhatsApp, avec notre assistant.',
         'أخبرونا بسبب الزيارة، والباقي يتم عبر واتساب مع مساعدنا.',
@@ -449,7 +454,7 @@ const T = {
   fqEye: ['Questions fréquentes', 'أسئلة شائعة', 'Common questions'],
   fqH: ['Bon à savoir', 'معلومات مفيدة', 'Good to know'],
   ftRights: ['Tous droits réservés', 'جميع الحقوق محفوظة', 'All rights reserved'],
-  ftBy: ['Rendez-vous gérés avec', 'إدارة المواعيد عبر', 'Appointments run on'],
+  ftBy: ['Rendez-vous gérés avec', 'إدارة المواعيد عبر', 'Appointments managed with'],
   callL: ['Pour appeler', 'للاتصال', 'To call'],
   waL: ['Pour réserver (WhatsApp uniquement)', 'للحجز (واتساب فقط)', 'To book (WhatsApp only)'],
   waGo: ['Ouvrir WhatsApp', 'فتح واتساب', 'Open WhatsApp'],
@@ -460,10 +465,10 @@ const T = {
 const SERVICES = [
   ['check', ['Consultation et contrôle', 'الفحص والاستشارة', 'Check-up and consultation'], ['Un examen complet, des explications claires et un plan de soins adapté.', 'فحص شامل وشرح واضح وخطة علاج تناسبكم.', 'A full examination, clear explanations and a care plan that fits you.']],
   ['spark', ['Détartrage et hygiène', 'تنظيف الأسنان وإزالة الجير', 'Scaling and hygiene'], ['Des dents propres et des gencives saines, pour prévenir plutôt que soigner.', 'أسنان نظيفة ولثة سليمة: الوقاية خير من العلاج.', 'Clean teeth and healthy gums: prevention before treatment.']],
-  ['tooth', ['Soins des caries et dévitalisation', 'علاج التسوس وعلاج العصب', 'Fillings and root canal'], ['Soigner la dent, soulager la douleur et la conserver le plus longtemps possible.', 'نعالج السن ونزيل الألم ونحافظ عليه أطول مدة ممكنة.', 'We treat the tooth, relieve the pain and keep it for as long as possible.']],
-  ['crown', ['Couronnes', 'تيجان الأسنان', 'Crowns'], ['Une couronne fixe pour retrouver une dent solide et un sourire naturel.', 'تاج ثابت يعيد للسن قوته وللابتسامة مظهرها الطبيعي.', 'A fixed crown, for a strong tooth and a natural smile again.']],
-  ['implant', ['Implants dentaires', 'زراعة الأسنان', 'Dental implants'], ['Remplacer une dent manquante par une dent fixe, solide et naturelle.', 'تعويض السن المفقود بسن ثابت، متين وطبيعي المظهر.', 'Replace a missing tooth with a fixed one, strong and natural.']],
-  ['bolt', ['Urgences dentaires', 'الحالات المستعجلة', 'Dental emergencies'], ['Douleur, dent cassée, gonflement : écrivez-nous, nous vous recevons au plus vite.', 'ألم، سن مكسور أو تورم: راسلونا ونستقبلكم في أقرب وقت.', 'Pain, a broken tooth, swelling: write to us and we see you as soon as we can.']]
+  ['tooth', ['Soins des caries et dévitalisation', 'علاج التسوس وعلاج العصب', 'Fillings and root canal'], ['Soigner la dent, soulager la douleur et la conserver le plus longtemps possible.', 'نعالج السن ونزيل الألم ونحافظ عليها أطول مدة ممكنة.', 'We treat the tooth, relieve the pain and keep it for as long as possible.']],
+  ['crown', ['Couronnes', 'تيجان الأسنان', 'Crowns'], ['Une couronne fixe pour retrouver une dent solide et un sourire naturel.', 'تاج ثابت يعيد للسن قوتها وللابتسامة مظهرها الطبيعي.', 'A fixed crown, for a strong tooth and a natural smile again.']],
+  ['implant', ['Implants dentaires', 'زراعة الأسنان', 'Dental implants'], ['Remplacer une dent manquante par une dent fixe, solide et naturelle.', 'تعويض السن المفقودة بسن ثابتة، متينة وطبيعية المظهر.', 'Replace a missing tooth with a fixed one, strong and natural.']],
+  ['bolt', ['Urgences dentaires', 'الحالات المستعجلة', 'Dental emergencies'], ['Douleur, dent cassée, gonflement : écrivez-nous, nous vous recevons au plus vite.', 'ألم، سن مكسورة أو تورم: راسلونا ونستقبلكم في أقرب وقت.', 'Pain, a broken tooth, swelling: write to us and we see you as soon as we can.']]
 ];
 const ICONS = {
   check: '<path d="M9 3h6a2 2 0 0 1 2 2v0h1a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1a2 2 0 0 1 2-2z"/><path d="M8.500 13.500l2.500 2.500 4.500-5"/>',
@@ -480,8 +485,8 @@ const REASONS = [
 const FAQ = [
   [['Comment prendre rendez-vous ?', 'كيف أحجز موعداً؟', 'How do I book a visit?'],
    ['Appuyez sur « Réserver sur WhatsApp » et envoyez le message déjà écrit. Notre assistant vous propose les horaires libres et confirme votre rendez-vous dans la conversation.',
-    'اضغطوا على «احجز عبر واتساب» وأرسلوا الرسالة الجاهزة. يعرض عليكم مساعدنا الأوقات المتاحة ويؤكد موعدكم داخل المحادثة.',
-    'Tap “Book on WhatsApp” and send the message already written. Our assistant offers the free times and confirms your visit in the conversation.']],
+    'اضغطوا على «احجزوا عبر واتساب» وأرسلوا الرسالة الجاهزة. يعرض عليكم مساعدنا الأوقات المتاحة ويؤكد موعدكم داخل المحادثة.',
+    'Tap “Book on WhatsApp” and send the message already written. Our assistant shows the available times and confirms your visit in the conversation.']],
   [['Puis-je déplacer ou annuler mon rendez-vous ?', 'هل يمكنني تغيير الموعد أو إلغاؤه؟', 'Can I move or cancel my visit?'],
    ['Oui. Répondez simplement dans la même conversation WhatsApp : l’équipe du cabinet reçoit votre demande.',
     'نعم. يكفي أن تردوا في محادثة واتساب نفسها، ويصل طلبكم إلى فريق العيادة.',
@@ -498,7 +503,7 @@ const FAQ = [
 /* the conversation in the phone: [who, fr, ar, en, button?] */
 const CHAT = [
   ['out', 'Bonjour Nova Dental, je souhaite prendre rendez-vous.', 'السلام عليكم Nova Dental، أرغب في حجز موعد.', 'Hello Nova Dental, I would like to book an appointment.'],
-  ['in', 'Bonjour 👋 Bienvenue chez Nova Dental.\nVoici les prochains horaires libres :', 'مرحباً 👋 أهلاً بكم في Nova Dental.\nهذه أقرب الأوقات المتاحة:', 'Hello 👋 Welcome to Nova Dental.\nHere are the next free times:', ['Voir les horaires', 'عرض الأوقات', 'See the times']],
+  ['in', 'Bonjour 👋 Bienvenue chez Nova Dental.\nVoici les prochains horaires libres :', 'مرحباً 👋 أهلاً بكم في Nova Dental.\nهذه أقرب الأوقات المتاحة:', 'Hello 👋 Welcome to Nova Dental.\nHere are the next available times:', ['Voir les horaires', 'عرض الأوقات', 'See available times']],
   ['out', 'Demain · 10:30', 'غداً · 10:30', 'Tomorrow · 10:30'],
   ['in', '✅ Rendez-vous enregistré\nDemain à 10:30\nNous vous enverrons un rappel.', '✅ تم تسجيل الموعد\nغداً على الساعة 10:30\nسنرسل لكم تذكيراً.', '✅ Appointment recorded\nTomorrow at 10:30\nWe will send you a reminder.']
 ];
@@ -568,7 +573,7 @@ function draw() {
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('.langs button');
-  if (b) { lang = b.dataset.lang; try { localStorage.setItem('nova-lang', lang); } catch (x) {} draw(); return; }
+  if (b) { lang = b.dataset.lang; try { localStorage.setItem('nova-lang', lang); } catch (x) {} try { const u = new URL(location.href); u.searchParams.set('lang', lang); history.replaceState(null, '', u); } catch (x) {} draw(); return; }
   const c = e.target.closest('.chip');
   if (c) { const k = Number(c.dataset.k); reason = reason === k ? -1 : k; $$('.chip').forEach(x => x.setAttribute('aria-pressed', String(Number(x.dataset.k) === reason))); links(); }
 });
